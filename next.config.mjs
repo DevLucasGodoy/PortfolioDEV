@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import mdx from "@next/mdx";
 import createNextIntlPlugin from "next-intl/plugin";
 
@@ -25,6 +26,7 @@ const csp = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   pageExtensions: ["ts", "tsx", "md", "mdx"],
+  env: { NEXT_PUBLIC_APP_VERSION: JSON.parse(readFileSync("./package.json", "utf8")).version },
   transpilePackages: ["next-mdx-remote"],
   // Posts are read from disk at runtime by the RSS route
   outputFileTracingIncludes: { "/api/rss": ["./src/posts/**/*"] },

@@ -23,6 +23,7 @@ export async function Footer() {
             </a>
           ),
         })}
+        {" "}· v{process.env.NEXT_PUBLIC_APP_VERSION}
       </p>
       <div className="flex gap-1">
         {social.map((item) => {
