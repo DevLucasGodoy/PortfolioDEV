@@ -75,7 +75,7 @@ export const Header = () => {
           />
           <span className="flex flex-col leading-tight">
             <span className="text-xs font-semibold text-foreground">{person.name}</span>
-            <span className="text-[11px] text-muted-foreground">{t("role")}</span>
+            <span className="text-xs text-muted-foreground">{t("role")}</span>
           </span>
           <StatusBadge className="hidden sm:inline-flex">{t("available")}</StatusBadge>
         </Link>

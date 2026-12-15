@@ -15,7 +15,7 @@ export default function Post({
   return (
     <Link
       href={`/${locale}/blog/${post.slug}`}
-      className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-xs transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:flex-row"
+      className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-[var(--shadow-card)] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:flex-row"
     >
       {post.metadata.image && (
         <div className="relative aspect-video overflow-hidden bg-muted sm:aspect-auto sm:w-2/5">

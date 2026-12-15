@@ -81,10 +81,10 @@ export function Experience({ locale }: { locale: string }) {
         <SectionHeader eyebrow={landing.experience.eyebrow} title={landing.experience.title} />
       </Reveal>
 
-      <Reveal className="mb-14 overflow-hidden rounded-3xl border border-border bg-card shadow-xs">
+      <Reveal className="mb-14 overflow-hidden rounded-3xl border border-border bg-card shadow-[var(--shadow-card)]">
         <div className="p-5 sm:p-6">
           <p className="text-sm font-semibold text-foreground">{landing.experience.github}</p>
-          <p className="mb-4 text-xs text-muted-foreground">
+          <p className="mb-4 text-sm text-muted-foreground">
             {total} {landing.experience.contributions}
           </p>
           <div className="grid grid-flow-col grid-rows-7 gap-1 overflow-hidden">

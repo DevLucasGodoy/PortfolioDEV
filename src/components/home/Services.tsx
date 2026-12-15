@@ -7,7 +7,7 @@ export function Services({ locale }: { locale: string }) {
   const { services } = getContent(locale).landing;
 
   return (
-    <Section id="services">
+    <Section id="services" className="bg-surface">
       <Reveal>
         <SectionHeader eyebrow={services.eyebrow} title={services.title} />
       </Reveal>

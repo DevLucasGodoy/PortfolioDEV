@@ -28,7 +28,7 @@ export function Hire({ locale }: { locale: string }) {
               <p className="text-center text-lg font-semibold leading-tight text-foreground">
                 {person.name}
               </p>
-              <p className="flex items-center gap-1 text-xs text-muted-foreground">
+              <p className="flex items-center gap-1 text-[13px] text-muted-foreground">
                 <LuMapPin className="size-3" /> {hire.location}
               </p>
             </div>
@@ -37,7 +37,7 @@ export function Hire({ locale }: { locale: string }) {
                 <div key={stat.label} className="py-2">
                   <dt className="sr-only">{stat.label}</dt>
                   <dd className="text-2xl font-semibold text-foreground">{stat.value}</dd>
-                  <dd className="text-xs text-muted-foreground">{stat.label}</dd>
+                  <dd className="text-[13px] text-muted-foreground">{stat.label}</dd>
                 </div>
               ))}
             </dl>
@@ -68,7 +68,7 @@ export function Hire({ locale }: { locale: string }) {
           <span className="text-lg font-normal text-muted-foreground">{hire.plan.period}</span>
         </p>
         {hire.plan.others && (
-          <p className="-mt-2 text-xs text-muted-foreground">
+          <p className="-mt-2 text-[13px] text-muted-foreground">
             {hire.plan.href ? (
               <a
                 href={hire.plan.href}

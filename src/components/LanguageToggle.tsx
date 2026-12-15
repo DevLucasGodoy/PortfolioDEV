@@ -22,7 +22,7 @@ export function LanguageToggle({ className }: { className?: string }) {
       title={t(nextLocale)}
       className={className}
     >
-      <span className="text-[11px] font-semibold">{locale.toUpperCase()}</span>
+      <span className="text-xs font-semibold">{locale.toUpperCase()}</span>
     </button>
   );
 }

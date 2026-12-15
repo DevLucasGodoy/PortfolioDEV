@@ -6,7 +6,7 @@ export function Chip({ className, children }: { className?: string; children: Re
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1 rounded-full border border-border bg-muted px-2.5 py-0.5 text-xs text-muted-foreground",
+        "inline-flex items-center gap-1 rounded-full border border-border bg-surface px-2.5 py-0.5 text-xs font-medium text-muted-foreground",
         className,
       )}
     >
@@ -69,9 +69,12 @@ export function SectionHeader({
   as?: "h1" | "h2";
 }) {
   return (
-    <div className={cn("mb-10 flex flex-col gap-2", className)}>
-      <span className="font-mono text-sm text-primary italic">{`// ${eyebrow}`}</span>
-      <Tag className="text-3xl font-semibold tracking-tight text-balance text-foreground sm:text-4xl">
+    <div className={cn("mb-12 flex flex-col gap-4", className)}>
+      <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/25 bg-primary-soft px-3 py-1 font-mono text-xs font-medium tracking-wide text-primary uppercase">
+        <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
+        {eyebrow}
+      </span>
+      <Tag className="text-3xl font-bold tracking-[-0.025em] text-balance text-foreground sm:text-5xl">
         {title}
       </Tag>
     </div>
@@ -80,7 +83,7 @@ export function SectionHeader({
 
 export function Card({ className, children }: { className?: string; children: React.ReactNode }) {
   return (
-    <div className={cn("rounded-3xl border border-border bg-card shadow-xs", className)}>
+    <div className={cn("rounded-3xl border border-border bg-card shadow-[var(--shadow-card)] transition-[box-shadow,border-color,translate] duration-300", className)}>
       {children}
     </div>
   );

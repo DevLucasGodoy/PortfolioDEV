@@ -126,7 +126,7 @@ export function Mailchimp({ id, className }: { id?: string; className?: string }
         </p>
       </div>
 
-      <div className="grid overflow-hidden rounded-3xl border border-border bg-card shadow-xs md:grid-cols-[240px_1fr]">
+      <div className="grid overflow-hidden rounded-3xl border border-border bg-card shadow-[var(--shadow-card)] md:grid-cols-[240px_1fr]">
         <aside className="flex flex-col gap-3 border-b border-border p-6 md:border-r md:border-b-0">
           <StatusBadge className="w-fit">{landing.hire.available}</StatusBadge>
           <span className="relative size-16 overflow-hidden rounded-full border border-border">
@@ -143,7 +143,7 @@ export function Mailchimp({ id, className }: { id?: string; className?: string }
             <p className="text-sm text-muted-foreground">{landing.role}</p>
           </div>
           {step > 1 && services[service] && (
-            <div className="mt-2 rounded-2xl bg-muted p-3 text-xs">
+            <div className="mt-2 rounded-2xl bg-muted p-3 text-[13px]">
               <p className="font-medium text-foreground">{services[service].title}</p>
               <p className="mt-1 flex items-center gap-1 text-muted-foreground">
                 <LuClock className="size-3" /> {services[service].duration}
@@ -190,7 +190,7 @@ export function Mailchimp({ id, className }: { id?: string; className?: string }
                       <span className="block text-sm font-medium text-foreground">
                         {item.title}
                       </span>
-                      <span className="block text-xs text-muted-foreground">
+                      <span className="block text-[13px] text-muted-foreground">
                         {item.description}
                       </span>
                     </span>
@@ -198,7 +198,7 @@ export function Mailchimp({ id, className }: { id?: string; className?: string }
                       <span className="block text-sm font-semibold text-foreground">
                         {item.price}
                       </span>
-                      <span className="block text-xs text-muted-foreground">{item.duration}</span>
+                      <span className="block text-[13px] text-muted-foreground">{item.duration}</span>
                     </span>
                   </button>
                 ))}

@@ -52,7 +52,7 @@ export function Testimonials() {
               </blockquote>
               <figcaption className="mt-5">
                 <p className="text-sm font-medium text-foreground">{item.name}</p>
-                <p className="text-xs text-muted-foreground">{item.role}</p>
+                <p className="text-[13px] text-muted-foreground">{item.role}</p>
               </figcaption>
             </motion.figure>
           </AnimatePresence>

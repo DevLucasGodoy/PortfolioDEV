@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { LuArrowUpRight } from "react-icons/lu";
 
-const tile = "relative overflow-hidden rounded-3xl border border-border bg-card shadow-xs";
+const tile = "relative overflow-hidden rounded-3xl border border-border bg-card shadow-[var(--shadow-card)]";
 
 export function AboutBento() {
   const { landing, person } = useContent();
@@ -39,7 +39,7 @@ export function AboutBento() {
           {about.trip.title}
           {about.trip.href && <LuArrowUpRight className="size-3.5 text-primary" />}
         </span>
-        <span className="rounded-full border border-border px-2 py-0.5 text-[11px] whitespace-nowrap text-muted-foreground">
+        <span className="rounded-full border border-border px-2 py-0.5 text-xs whitespace-nowrap text-muted-foreground">
           {about.trip.count}
         </span>
       </div>
@@ -70,7 +70,7 @@ export function AboutBento() {
         <div className="grid grid-cols-2 gap-4">
           {/* Everyday stack */}
           <div className={cn(tile, "flex flex-col gap-3 p-4")}>
-            <span className="text-[11px] tracking-wide text-muted-foreground uppercase">
+            <span className="text-xs tracking-wide text-muted-foreground uppercase">
               {about.stack.label}
             </span>
             <div className="grid flex-1 grid-cols-2 gap-2">
@@ -82,7 +82,7 @@ export function AboutBento() {
                     className="flex flex-col items-center justify-center gap-1.5 rounded-2xl bg-muted p-2 text-center"
                   >
                     {Icon && <Icon className="size-6 text-foreground" />}
-                    <span className="text-[11px] font-medium text-muted-foreground">
+                    <span className="text-xs font-medium text-muted-foreground">
                       {item.name}
                     </span>
                   </span>

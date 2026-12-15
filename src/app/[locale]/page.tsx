@@ -58,7 +58,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Hero cvHref={cvHref} />
       <AboutBento />
 
-      <Section id="works">
+      <Section id="works" className="bg-surface">
         <Reveal>
           <SectionHeader eyebrow={landing.works.eyebrow} title={landing.works.title} />
         </Reveal>
@@ -84,7 +84,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Services locale={locale} />
       <Testimonials />
 
-      <Section id="hire">
+      <Section id="hire" className="bg-surface">
         <Reveal>
           <SectionHeader eyebrow={landing.hire.eyebrow} title={landing.hire.title} />
         </Reveal>

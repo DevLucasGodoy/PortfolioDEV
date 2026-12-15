@@ -138,7 +138,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
                   </span>
                   <div>
                     <p className="text-sm font-medium text-foreground">{cert.name}</p>
-                    <p className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+                    <p className="mt-1 flex flex-wrap items-center gap-1.5 text-[13px] text-muted-foreground">
                       {cert.issuer} <Chip>{cert.date}</Chip>
                     </p>
                   </div>

@@ -36,7 +36,7 @@ export function WorkFolders({ projects }: { projects: ProjectItem[] }) {
             )}
           >
             {t(name)}
-            <span className="ml-1.5 text-xs opacity-60">
+            <span className="ml-1.5 text-xs opacity-80">
               {name === "all" ? projects.length : projects.filter((p) => p.folder === name).length}
             </span>
           </button>
