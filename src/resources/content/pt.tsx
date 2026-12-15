@@ -25,7 +25,7 @@ const person: Person = {
 
 const newsletter: Newsletter = {
   display: true,
-  title: <>Entre em Contato</>,
+  title: <>Entre em contato</>,
   description: (
     <>
       Tem um projeto em mente, oportunidade de parceria ou só quer trocar uma ideia sobre
@@ -505,7 +505,7 @@ const about: About = {
 const blog: Blog = {
   path: "/blog",
   label: "Blog",
-  title: "Escrevendo sobre tecnologia e desenvolvimento...",
+  title: "Escrevendo sobre tecnologia e desenvolvimento",
   description: `Leia o que ${person.name} tem publicado recentemente`,
 };
 

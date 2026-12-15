@@ -25,7 +25,7 @@ const person: Person = {
 
 const newsletter: Newsletter = {
   display: true,
-  title: <>Get in Touch</>,
+  title: <>Get in touch</>,
   description: (
     <>
       Have a project in mind, a partnership opportunity, or just want to talk tech? Fill out the
@@ -502,7 +502,7 @@ const about: About = {
 const blog: Blog = {
   path: "/blog",
   label: "Blog",
-  title: "Writing about technology and development...",
+  title: "Writing about technology and development",
   description: `Read what ${person.name} has published recently`,
 };
 

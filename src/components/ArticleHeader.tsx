@@ -22,7 +22,7 @@ export function ArticleHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <header className="border-b border-border px-5 pt-28 pb-10 sm:px-10 md:pt-36">
+    <header className="border-b border-border px-5 pt-12 pb-10 sm:px-10 md:pt-20">
       <Link
         href={backHref}
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"

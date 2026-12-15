@@ -30,7 +30,7 @@ export function ProjectCard({
           wide && "md:aspect-auto md:w-1/2",
         )}
       >
-        {project.image && (
+        {project.image ? (
           <Image
             src={project.image}
             alt={project.title}
@@ -38,6 +38,19 @@ export function ProjectCard({
             sizes="(max-width: 768px) 100vw, 440px"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
+        ) : (
+          // No screenshot yet: a monogram keeps the card from reading as a broken image.
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 grid place-items-center text-6xl font-bold tracking-[-0.03em] text-primary/70 transition-transform duration-500 group-hover:scale-105"
+          >
+            {project.title
+              .split(/\s+/)
+              .slice(0, 2)
+              .map((word) => word[0])
+              .join("")
+              .toUpperCase()}
+          </span>
         )}
       </div>
       <div
@@ -57,18 +70,11 @@ export function ProjectCard({
           {project.summary}
         </p>
         <div className="mt-auto flex items-center justify-between gap-3 border-t border-border pt-4">
-          <span className="flex min-w-0 items-center gap-2.5">
-            <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-sm font-semibold text-primary">
-              {project.title.charAt(0)}
-            </span>
-            <span className="flex min-w-0 flex-col leading-tight">
-              <span className="truncate text-sm font-medium text-foreground">{project.title}</span>
-              <span className="truncate text-[13px] text-muted-foreground">
-                {project.link
-                  ? project.link.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "")
-                  : project.tag}
-              </span>
-            </span>
+          {/* Title and tag already sit above; the footer only adds where it lives. */}
+          <span className="truncate text-sm font-medium text-muted-foreground transition-colors group-hover:text-foreground">
+            {project.link
+              ? project.link.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "")
+              : label}
           </span>
           <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-transform duration-300 group-hover:rotate-45">
             <LuArrowUpRight className="size-4" />

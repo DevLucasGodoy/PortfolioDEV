@@ -25,8 +25,8 @@ export default async function Blog({ params }: { params: Promise<{ locale: strin
         title={blog.title}
         description={blog.description}
       />
-      <Section className="pt-28 md:pt-36">
-        <SectionHeader as="h1" eyebrow={blog.label} title={blog.title} />
+      <Section className="pt-12 md:pt-20">
+        <SectionHeader as="h1" eyebrow={blog.label} title={blog.title} className="mb-8 sm:mb-10" />
         <Posts />
       </Section>
       <Section className="border-b-0">

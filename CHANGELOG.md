@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.3.3] — 2026-12-14
+
+### Ajustes
+
+- Blog, Projetos, Sobre e artigos começam mais perto do topo; título e conteúdo ficaram mais próximos.
+- Projetos sem imagem mostram as iniciais do projeto em vez de uma caixa vazia.
+- Rodapé dos cartões de projeto mostra só o site (ou "Saiba mais"), sem repetir o título.
+- Título do Blog sem reticências e "Entre em contato" com o mesmo cabeçalho das outras seções.
+
 ## [2.3.2] — 2026-12-14
 
 ### Ajustes

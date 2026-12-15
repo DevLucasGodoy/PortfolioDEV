@@ -37,7 +37,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
         description={about.description}
       />
 
-      <section className="border-b border-border px-5 pt-28 pb-16 sm:px-10 md:pt-36">
+      <section className="border-b border-border px-5 pt-12 pb-16 sm:px-10 md:pt-20">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-center">
           <span className="relative size-32 shrink-0 overflow-hidden rounded-3xl border border-border shadow-lg">
             <Image

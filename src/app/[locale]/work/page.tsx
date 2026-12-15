@@ -25,8 +25,13 @@ export default async function Work({ params }: { params: Promise<{ locale: strin
         title={work.title}
         description={work.description}
       />
-      <Section className="border-b-0 pt-28 md:pt-36">
-        <SectionHeader as="h1" eyebrow={work.label} title={landing.works.title} />
+      <Section className="border-b-0 pt-12 md:pt-20">
+        <SectionHeader
+          as="h1"
+          eyebrow={work.label}
+          title={landing.works.title}
+          className="mb-8 sm:mb-10"
+        />
         <Projects />
       </Section>
     </Shell>

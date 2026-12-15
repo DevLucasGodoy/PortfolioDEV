@@ -2,7 +2,7 @@
 
 import { useContent } from "@/components/ContentProvider";
 import { Button } from "@/components/ui/button";
-import { StatusBadge } from "@/components/ui/primitives";
+import { SectionHeader, StatusBadge } from "@/components/ui/primitives";
 import { cn } from "@/lib/utils";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
@@ -109,11 +109,8 @@ export function Mailchimp({ id, className }: { id?: string; className?: string }
 
   return (
     <div id={id} className={cn("scroll-mt-20", className)}>
-      <div className="mb-8 flex flex-col gap-2">
-        <span className="font-mono text-sm text-primary italic">{`// ${landing.cta.connect}`}</span>
-        <h2 className="text-3xl font-semibold tracking-tight text-balance text-foreground sm:text-4xl">
-          {newsletter.title}
-        </h2>
+      <div className="mb-8 flex flex-col gap-3">
+        <SectionHeader eyebrow={landing.cta.connect} title={newsletter.title} className="mb-1" />
         <p className="max-w-xl text-muted-foreground">{newsletter.description}</p>
         <p className="text-sm text-muted-foreground">
           {t("direct")}{" "}
