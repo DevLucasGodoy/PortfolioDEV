@@ -1,0 +1,37 @@
+---
+title: "FC Access"
+publishedAt: "2026-11-30"
+summary: "In development: First Class Dev's remote access and support tool, a Brazilian alternative to AnyDesk and TeamViewer, written in Rust."
+images: []
+tag: "SaaS"
+team:
+  - name: "Lucas Godoy"
+    role: "Senior Developer"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://www.linkedin.com/in/devlucasgodoy/"
+---
+
+## Overview
+
+**FC Access** is First Class Dev's remote access and support tool, a Brazilian alternative to AnyDesk, TeamViewer and LogMeIn. Windows first. It is in development.
+
+## Solution
+
+- **Connect by computer ID**
+- **Desktop app** for Windows, with its own installer
+- **Rendezvous server** on Cloudflare Workers
+- **Command line** for diagnostics and tests
+
+## Architecture
+
+- Derived from OpenDesk (Apache-2.0), with a project rule that bans AGPL code
+- Separate crates for protocol, codec, network, platform, session and relay
+- 95 tests and an end-to-end test by ID
+
+## Tech Stack
+
+- Rust, Cloudflare Workers (TypeScript), Inno Setup
+
+## Status
+
+In development.

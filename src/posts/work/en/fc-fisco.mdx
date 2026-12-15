@@ -1,0 +1,38 @@
+---
+title: "FC Fisco"
+publishedAt: "2026-11-30"
+summary: "In development: a platform to issue Brazilian NF-e and NFS-e invoices with the company's A1 certificate, with no paid gateway, ready for IBS and CBS."
+images: []
+tag: "SaaS"
+team:
+  - name: "Lucas Godoy"
+    role: "Senior Developer"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://www.linkedin.com/in/devlucasgodoy/"
+---
+
+## Overview
+
+**FC Fisco** is First Class Dev's tax platform: it issues NF-e invoices via SEFAZ and NFS-e via Brazil's National System using the company's own A1 certificate, with no paid gateway in between. It is in development.
+
+## Problem
+
+Businesses that invoice from their own system usually pay a middleman per invoice and depend on its schedule to keep up with layout changes, such as those from the tax reform.
+
+## Solution
+
+- **NF-e** straight to SEFAZ and **NFS-e** via the National System
+- **XML signing** with the company's A1 certificate
+- **New NFS-e layout** (NT 009) with automatic switch on the cutoff date
+- **IBS/CBS group** from the tax reform
+- **Multi-company**, with reports and email notices
+
+## Tech Stack
+
+- NestJS, TypeScript, Prisma, Zod
+- node-forge and xml-crypto for certificate and signing
+- Vitest with snapshots validated against the official XSD
+
+## Status
+
+In development.

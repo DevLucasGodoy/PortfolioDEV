@@ -1,0 +1,38 @@
+---
+title: "FC Fisco"
+publishedAt: "2026-11-30"
+summary: "Em desenvolvimento: plataforma para emitir NF-e e NFS-e com o certificado A1 da empresa, sem gateway pago, já preparada para IBS e CBS."
+images: []
+tag: "SaaS"
+team:
+  - name: "Lucas Godoy"
+    role: "Desenvolvedor Sênior"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://www.linkedin.com/in/devlucasgodoy/"
+---
+
+## Visão Geral
+
+**FC Fisco** é a plataforma fiscal da First Class Dev: emite NF-e na SEFAZ e NFS-e no Sistema Nacional com o certificado A1 da própria empresa, sem gateway pago no meio. Está em desenvolvimento.
+
+## Problema
+
+Quem emite nota pelo próprio sistema costuma pagar um intermediário por nota e depender do prazo dele para acompanhar as mudanças de leiaute, como as da reforma tributária.
+
+## Solução
+
+- **NF-e** direto na SEFAZ e **NFS-e** no Sistema Nacional
+- **Assinatura XML** com o certificado A1 da empresa
+- **Novo leiaute da NFS-e** (NT 009) com troca automática na data de corte
+- **Grupo IBS/CBS** da reforma tributária
+- **Multiempresa**, com relatórios e avisos por e-mail
+
+## Stack Técnica
+
+- NestJS, TypeScript, Prisma, Zod
+- node-forge e xml-crypto para certificado e assinatura
+- Vitest com snapshots validados contra o XSD oficial
+
+## Status
+
+Em desenvolvimento.
